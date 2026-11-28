@@ -61,7 +61,7 @@ jobs:
       - name: Generate GitHub Streak
         uses: zients/github-readme-streak-stats@v2
         with:
-          options: "user=${{ github.repository_owner }}&background=0D1117&border=30363D&stroke=30363D&ring=F0C14B&fire=F0C14B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F0C14B&sideLabels=8B949E&dates=6E7681&hide_border=true&border_radius=12&card_width=900&card_height=195"
+          options: "user=${{ github.repository_owner }}&background=0D1117&border=30363D&stroke=30363D&ring=F0C14B&fire=F0C14B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F0C14B&sideLabels=8B949E&dates=6E7681&hide_border=true&border_radius=12&card_width=900&card_height=195&starting_year=2022"
           path: profile/streak.svg
           token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
 
