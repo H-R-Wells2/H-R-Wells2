@@ -45,32 +45,25 @@ Good systems do the work, so people don't have to.
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="45%" valign="top">
 
 I co-founded **[Alllyphant](https://www.alllyphant.com)**, a Mumbai-based **growth partner** for small and mid-sized businesses.
-We fix the places where growth leaks: businesses that are **not found, not trusted, not contacted, or not followed up**.
 
-My side is **technology, systems and data**:
+Most businesses don't lack customers. They **leak** them: not found, not trusted, not contacted, not followed up.
 
-- **Lead-focused websites** with SEO, local SEO, **AEO & GEO** (answer & generative engine optimization)
-- **Custom CRMs**, lead capture, routing and follow-up
-- **Business process automation** and API integrations (WhatsApp, Telegram, email)
-- **Dashboards & analytics** so owners see what's happening
-- **AI-powered workflows** that take repetitive work off people's hands
+My side is **technology, systems and data**: I build the systems a growing business runs on, so nothing falls through the cracks.
+
+<a href="https://www.alllyphant.com"><img src="https://img.shields.io/badge/alllyphant.com-Visit-F0C14B?style=for-the-badge&labelColor=111111"/></a>
 
 </td>
-<td width="40%" valign="top">
+<td width="55%" valign="top">
 
-**Recent client work**
-
-| Project | Type |
+| Where growth leaks | What I build |
 | --- | --- |
-| [alllyphant.com](https://www.alllyphant.com) | Agency site · Next.js 15 |
-| [Yashodhan Associates](https://yashodhanassociates.com) | PMC site + CMS |
-| [Beyond Basics](https://bbc.hrwells.dev) | Custom e-commerce + admin |
-| [Mahasagar](https://mahasagar.hrwells.dev) | Restaurant site |
-| [Hightech Plast](https://hightechplast.com) | Company site |
-| [SoVi Interiors](https://sovi.design) | Landing page |
+| 🔎 **Not found** | SEO, local SEO, **AEO & GEO** (AI search) |
+| 🛡️ **Not trusted** | Fast, lead-focused websites & web apps |
+| 📞 **Not contacted** | Lead capture, routing, WhatsApp & email integrations |
+| 🔁 **Not followed up** | Custom CRMs, **AI automation**, dashboards & analytics |
 
 </td>
 </tr>
