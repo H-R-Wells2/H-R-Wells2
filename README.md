@@ -15,7 +15,7 @@ from the first pixel to the production server.
 
 <a href="https://hrwells.dev/"><img src="https://img.shields.io/badge/Portfolio-hrwells.dev-F0C14B?style=for-the-badge&logo=vercel&logoColor=111111"/></a>
 <a href="https://www.alllyphant.com"><img src="https://img.shields.io/badge/Alllyphant-Growth_Partner-F0C14B?style=for-the-badge&labelColor=111111"/></a>
-<a href="https://www.linkedin.com/in/shubham-kadam-0620b722a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/hrwells/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="mailto:kadamshubham10246@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://t.me/h_r_wells"><img src="https://img.shields.io/badge/Telegram-Message-229ED9?style=for-the-badge&logo=telegram&logoColor=white"/></a>
 
